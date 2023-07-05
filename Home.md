@@ -1,7 +1,8 @@
-Welcome to the TravianBotSharp wiki!
+Welcome to the TravianBotSharp Wiki!
 
 # Note
 This wiki is for finding the solution to your problem, not the tutorial on how to use TravianBotSharp (aka TBS).
+
 If you have any questions, please ask in [our discord server](https://discord.gg/mBa4f2K)
 
 # Main features
@@ -15,6 +16,7 @@ If you have any questions, please ask in [our discord server](https://discord.gg
 ## Tech specification
 
 Currently, TBS only runs on Windows.
+
 If you want to run TBS on VPS, it must be Windows VPS
 
 ## Credits
