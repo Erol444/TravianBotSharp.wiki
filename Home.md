@@ -11,3 +11,12 @@ If you have any questions, please ask in [our discord server](https://discord.gg
 - Auto explore adventures
 - Auto send farm list 
 - Auto NPC
+
+## Tech specification
+
+Currently, TBS only runs on Windows.
+If you want to run TBS on VPS, it must be Windows VPS
+
+## Credits
+
+- [Xceed Extended WPF Toolkit™](https://github.com/xceedsoftware/wpftoolkit)
